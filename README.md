@@ -16,6 +16,8 @@
 Provides an implementation of today's most used tokenizers, with a focus on performance and
 versatility.
 
+To compare a [language binding](bindings) with the [core implementation](tokenizers), use a string containing accented letters, emoji and spaces. Record the original text and the normalization settings alongside token IDs. Check offset units before using them to highlight spans. [Documentation](docs)
+
 ## Main features:
 
  - Train new vocabularies and tokenize, using today's most used tokenizers.
